@@ -114,4 +114,4 @@ The LLM is the brain of the AI system.
 
 It provides the core ability to understand input, reason over language, and generate output.
 
-Next: [3. Training and Tuning](03-Training-Tuning.md)
+Next: [3. Training and Tuning](03-Training-Tuning)
